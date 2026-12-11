@@ -20,7 +20,7 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       # The same action MintMaker runs on its own repository. It checks syntax
       # and schema only: a rule that matches no file or package still passes.
-      - uses: konflux-ci/renovate-config-validator-action@38e7cfa587bb5f49638ee31f55850e9994ae8837 # main
+      - uses: konflux-ci/renovate-config-validator-action@73eff4ba03fd79822f793c745d2be41c7f762958 # main
         with:
           config_file: renovate.jsonc
           strict: true
